@@ -1,5 +1,5 @@
 <h1 align="center">Ш41%</h1>
-<p align="center"><b>mathematician · musician · developer · entrepreneur</b><br>Berlin, Germany</p>
+<p align="center"><b>Alexander Wagner</b> · aka w41x · walx<br>mathematician · musician · developer · entrepreneur<br>Falkensee (a small town right next to Berlin), Germany</p>
 <p align="center">
   <a href="https://w41x.io">w41x.io</a> ·
   <a href="https://walx.tech">walx.tech</a> ·
@@ -11,10 +11,14 @@
 
 ### 🏢 Companies
 
-| | |
-|---|---|
-| **[WALX Tech e.K.](https://walx.tech)** | my own company |
-| **[falkOSS](https://falkoss.org)** | *Falcon Lake Open Source Software* – free software from Falkensee, next to Berlin. Open licences, developed in public, everything included, no telemetry. Non-profit gUG in formation. → [github.com/falkoss](https://github.com/falkoss) |
+**[WALX Tech e.K.](https://walx.tech)**<br>
+My IT company in Falkensee since July 2015 – applications and cloud infrastructure, so far mostly for startups around Berlin. Currently cooperating with [scoreready GmbH](https://scoreready.de).
+
+**[WALX Music e.K.](https://walx.music)**<br>
+Music notation with Dorico since July 2021.
+
+**[falkOSS – Falcon Lake Open Source Software gUG (haftungsbeschränkt) i. G.](https://falkoss.org)**<br>
+Free software from Falkensee, next to Berlin. Open licences, developed in public, everything included, no telemetry. Non-profit, founding in Q1 2027. → [github.com/falkoss](https://github.com/falkoss)
 
 ### 🛠️ Building at falkOSS
 
@@ -38,7 +42,12 @@
 
 ### 🧰 Tools of choice
 
-`Rust` `Nix` `Swift` `Svelte` `Flutter` `Lean 4` `PostgreSQL` `TypeScript` `WebAssembly`
+`Rust` `TypeScript` `Nix` `Swift` `Flutter` `Lean 4` `PostgreSQL`
+
+### 🎓 Beyond code
+
+B.Sc. in Mathematics from Humboldt-Universität zu Berlin, heading for an M.Sc. and a PhD on Lean 4, p-adic numbers and number theory.
+Piano for 25+ years, clarinet and classical singing (baritone) for 10+ years. More on [w41x.io](https://w41x.io).
 
 ---
 
