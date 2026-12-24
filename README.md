@@ -51,4 +51,4 @@ Piano for 25+ years, clarinet and classical singing (baritone) for 10+ years. Mo
 
 ---
 
-<p align="center"><a href="https://www.buymeacoffee.com/w41x">☕ buy me a coffee</a> · <a href="https://medium.com/@w41x">medium</a> · <a href="https://reddit.com/u/w41x">reddit</a></p>
+<p align="center"><a href="https://www.buymeacoffee.com/w41x">☕ buy me a coffee</a> · <a href="https://linkedin.com/in/walx">linkedin</a> · <a href="https://medium.com/@w41x">medium</a> · <a href="https://reddit.com/u/w41x">reddit</a></p>
